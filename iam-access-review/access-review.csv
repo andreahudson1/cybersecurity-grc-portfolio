@@ -1,8 +1,8 @@
-user_id,username,display_name,email,role,entitlement,last_login,manager,reviewer,review_decision,review_notes,remediation_ticket
-U001,j.smith,John Smith,j.smith@example.org,Finance,access_finance_admin,2026-09-25,manager1,manager1,Remove,"No longer in finance role",JIRA-1234
-U002,m.lee,Maria Lee,m.lee@example.org,HR,access_hr_admin,2026-08-12,manager2,manager2,Retain,"Business need confirmed; access required",JIRA-NA
-U003,t.chen,Tina Chen,t.chen@example.org,IT,access_windows_admin,2026-06-19,manager3,manager3,Remove,"Former contractor; no longer active",JIRA-1235
-U004,k.nelson,Ken Nelson,k.nelson@example.org,Operations,access_erp_reporting,2026-09-30,manager4,manager4,Retain,"Role still valid",JIRA-NA
-U005,s.green,Sarah Green,s.green@example.org,Finance,access_payables,2026-01-14,manager5,manager5,Remove,"Dormant account > 180 days, no business need",JIRA-1236
-U006,a.jones,Alex Jones,a.jones@example.org,Legal,access_contracts,2026-09-28,manager6,manager6,Retain,"Legal hold requiring access",JIRA-NA
-U007,r.morgan,Rebecca Morgan,r.morgan@example.org,Security,access_security_admin,2026-09-17,manager7,manager7,Retain,"Privileged access justified",JIRA-NA
+user_id,role,entitlement,system_owner,last_login,review_date,reviewer,review_decision,decision_rationale,approval_evidence,exception_id,remediation_ticket,due_date,remediation_status,implementation_date,verification_date,verification_evidence
+U001,Finance,access_finance_admin,Finance system owner,2026-09-25,2026-10-12,Finance manager,Remove,Transferred out of Finance; admin entitlement no longer needed,REV-001,,JIRA-1234,2026-10-19,Verified closed,2026-10-14,2026-10-15,REV-002
+U002,HR,access_hr_admin,HR system owner,2026-08-12,2026-10-12,HR manager,Retain,Documented HR administrator business need,REV-001,,,,Not applicable,,,
+U003,IT,access_windows_admin,IT system owner,2026-06-19,2026-10-12,IT manager,Remove,Former contractor; remove orphaned admin entitlement,REV-001,,JIRA-1235,2026-10-13,Open,,,
+U004,Operations,access_erp_reporting,ERP system owner,2026-09-30,2026-10-12,Operations manager,Retain,Reporting permission matches current role,REV-001,,,,Not applicable,,,
+U005,Finance,access_payables,Finance system owner,2026-01-14,2026-10-12,Finance manager,Remove,Dormant beyond 90-day policy threshold; no business need,REV-001,,JIRA-1236,2026-10-19,Pending verification,2026-10-16,,
+U006,Legal,access_contracts,Contracts system owner,2026-09-28,2026-10-12,Legal manager,Retain,Legal role requires access for active legal hold,REV-001,,,,Not applicable,,,
+U007,Security,access_security_admin,Security system owner,2026-09-17,2026-10-12,Security manager,Retain,Documented admin duty; assigned privilege approved,REV-001,,,,Not applicable,,,
