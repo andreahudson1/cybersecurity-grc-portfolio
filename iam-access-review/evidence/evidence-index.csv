@@ -1,0 +1,4 @@
+evidence_id,description,source,artifact,evidence_status,reviewer,date
+REV-001,Manager and system owner decisions; mock attestation,Simulated identity governance review,mock-manager-attestations.md,Reviewed (synthetic),GRC reviewer,2026-10-12
+REV-002,Post-removal configuration export; U001 entitlement absent,Simulated Finance system export,mock-revocation-verification.md,Verified in simulation,Independent IAM reviewer,2026-10-15
+REV-003,U005 closure request; not proof of removal,Simulated ticket update,mock-pending-closure.md,Insufficient for closure,GRC reviewer,2026-10-16
