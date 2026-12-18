@@ -1,0 +1,6 @@
+Policy ID,Policy name,Current version,Policy owner,Approval authority,Scenario status,Last review,Next review due,Review cadence (months),Source ID,Review status
+PHH-AC-001,Access control,1.0,Security Manager,CIO,Simulated baseline approved,2025-11-30,2026-11-30,12,E06,Overdue
+PHH-AT-001,Security awareness,1.2,Training Lead,Security Manager,Simulated baseline approved,2026-01-10,2027-01-10,12,E07,Due ≤30d
+PHH-IR-001,Incident response,1.1,Security Operations Lead,CIO,Simulated baseline approved,2026-04-15,2027-04-15,12,E06,Current
+PHH-AU-001,Logging and monitoring,1.0,Security Operations Lead,Security Manager,Simulated baseline approved,2026-06-30,2027-06-30,12,E05,Current
+PHH-TP-001,Third-party access,1.0,Vendor Risk Lead,CIO,Simulated baseline approved,2026-07-31,2027-07-31,12,E06,Current
