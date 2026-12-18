@@ -1,0 +1,10 @@
+Activity,Security Manager,GRC / Training,CIO,Privacy Officer,HR / Sponsor,Application/Data Owner,IAM / Security Operations
+Inventory / review schedule,A,R,C,I,I,I,I
+Draft revision / gap assessment,A,R,I,C,C,C,C
+Privacy and regulatory assessment,C,R,I,A,I,C,C
+Approve or reject policy,R,C,A,C,I,C,I
+Authorize access,C,I,I,C,R,A,C
+Execute access lifecycle changes,A,I,I,I,C,C,R
+Communication and training,A,R,I,C,C,I,I
+Validate gap closure,A,R,I,C,C,C,C
+Accept unresolved risk / exceptions,R,C,A,C,I,C,C

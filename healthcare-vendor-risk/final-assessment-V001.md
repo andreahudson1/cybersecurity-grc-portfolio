@@ -1,34 +1,34 @@
-# Final Assessment: Example Health Tech (Vendor V001)
+# Final assessment: Example Health Tech (V001)
+**Assessment recommendation only — synthetic case study.**
+Prepared by Andrea Hudson | Independent GRC Portfolio Project | October 12, 2026
 
-Prepared by: Andrea Hudson (GRC Analyst) — synthetic example  
-Date: 2026-10-12
+## Scope and business impact
+V001 provides a fictional patient portal and messaging service processing modeled ePHI and PII. Criticality is High because confidentiality, integrity and availability failures could compromise patients or clinical operations. The modeled contract began January 1, 2026 and ends January 1, 2027. This is a renewal review and an evaluation of proposed production expansion, not a new implementation; it does not establish the status of the actual or simulated existing deployment. V002 (supply inventory, PII), and V003 (telemedicine, PHI/PII) were preliminary screens, not full assessments. A separate full scope and recommendation would be required for each.
 
-## Executive summary
-- Service: Patient portal (handles PHI).
-- Overall recommendation: Approve with conditions.
-- Rationale: Vendor demonstrates strong encryption and MFA controls, incident response plan exists, and regular vulnerability scanning is in place. However, the absence of a formal annual penetration test and incomplete IR RTO definitions are notable gaps for a high-criticality PHI processing vendor. Mitigations are required prior to full approval.
-
-## Top findings (prioritized)
-1) Missing annual penetration test (Risk R001) — Score 20 (High/Critical). Action: vendor to perform pen-test within 90 days and provide remediation proof. Contractual requirement and evidence required before go-live for any new integration.
-2) IR plan lacks explicit RTO definitions (Risk R002) — Score 12 (Medium). Action: vendor to define RTOs and run a tabletop in 60 days; share summary report.
-3) Other controls (encryption at rest/transit, MFA for admin, regular scans) are implemented and validated.
-
-## Recommended contractual clauses & controls
-- Penetration testing clause: annual pen-test with written remediation plan; critical findings remediated within 30 days.
-- Right-to-audit: vendor to provide SOC 2 or equivalent within 12 months.
-- Data handling addendum: require explicit mapping of PHI flows and encryption of backups.
-- Incident notification SLA: notify within 24 hours of confirmed breach with delivery of IR timeline.
-
-## Monitoring and acceptance criteria
-- Acceptance (conditions met) when vendor provides: (a) completed pen-test report with closure evidence, (b) documented RTOs and tabletop summary, (c) updated backup encryption documentation.
-- Ongoing monitoring: quarterly vulnerability scan reports and semi-annual control attestations.
-
-## KPI / metrics to track (initial baseline)
-- Number of open high/critical vendor risks: 1 (R001).
-- Time to remediation (target): critical findings <30 days, high findings <60 days.
-- Evidence frequency: quarterly scans + annual attestation.
+## Evidence and limitations
+A mock database configuration shows only a limited at-rest sample; MFA configuration indicates intent, not proof of enforcement across the privileged population. The scan metadata indicates a reported quarterly cadence but omits complete coverage and remediation SLA. A draft incident plan lacks agreed recovery targets and exercise records. Independent assurance and an executed Business Associate Agreement (BAA) have not been provided. No controls were tested in a live environment. Statuses are Partial, Not evidenced, or Not met under stated modeled criteria; absence of evidence is not automatically a finding of legal noncompliance.
 
 ## Decision
-- Conditional Approval: allow integration for non-critical patient workflows only after immediate compensating controls and issue tracking; full approval upon evidence of pen-test and remediation.
+**Hold renewal approval/production expansion and authorization of live ePHI processing pending authorized review.** A draft exception proposes synthetic-only nonproduction evaluation, with no production credentials, integrations or live ePHI. This may proceed only after documented authorization, appropriate compensating controls, scope and expiration. No approval is recorded. Refer existing-service implications promptly to the authorized business owner, security and privacy/legal; do not unilaterally disrupt clinical continuity.
 
-Appendix: risk register excerpt, questionnaire evidence links, control mapping summary.
+| Risk | Current score / rating | Proposed mitigation / closure criterion | Due |
+| --- | --- | --- | --- |
+| R001 | 20 High | Review independent penetration testing and verify closure of significant findings | Dec 1 |
+| R009 | 20 High | Privacy/legal confirms data flows and executed BAA before authorized ePHI handling | Oct 30 |
+| R002 | 12 Medium | Agree RTO/RPO and review completed recovery/tabletop exercise | Nov 15 |
+| R006 | 12 Medium | Obtain SOC 2 Type II or suitable alternative assurance, review scope, exceptions and evidence | Dec 1 |
+| R007 | 12 Medium | Verify backup encryption, transport protection and restore evidence | Nov 15 |
+| R008 | 9 Medium | Review scan scope, remediation SLA, closure and aging reports | Nov 15 |
+
+Dates are explicit earlier pre-renewal commitments; V001 testing/assurance deadline is 50 days from Oct 12, and exercise/evidence deadline is 34 days, both earlier than the original 90- and 60-day maximum suggestions. Mandatory requirements cannot be waived through a risk score or a risk exception. Annual testing and SOC 2 are modeled contractual assurance criteria, not universal HIPAA requirements. A suitable alternate independent assessment may be considered under a documented review. A BAA is a distinct gate if a business associate handles ePHI.
+
+The Clinical Services Owner owns business risk. Vendor security and operations owners coordinate remediation; privacy/legal resolves the legal gate; security validates evidence. Only the authorized risk acceptance authority can accept remaining risks. The [draft exception EX-001](evidence/draft-exception-request.md) is not approved.
+
+## Risk scoring, reporting and follow-up
+Likelihood × impact, each scored 1–5, gives the score. High: 15–25; Medium: 7–14; Low: 1–6. Current ratings account for initial reported/evidenced controls, subject to uncertainty; inherent risk is the before-controls estimate. Target residual scores estimate the impact of successful mitigations. Validated residual is left unrated until independent evidence review and authorized closure. These are ordinal judgments, not measured probabilities.
+
+As of Oct 12, V001 has six open risks (two High, four Medium). Across the three vendors: twelve open risks, three High, nine Medium, none overdue on the snapshot date; no verified closures, so mean days to close is not applicable. Screening of V002/V003 is not approval. Review open risks weekly and after material evidence changes; reassess before renewal. After any authorized remediation, monitor quarterly scan evidence, exceptions and annual assurance per negotiated policy.
+
+RTO is the target time to restore service; RPO defines the tolerable loss of data measured in time. Neither replaces incident containment or notification timelines.
+
+See [risk register](risk-register.csv), [control mapping](control-mapping.csv), [questionnaire](security-questionnaire.csv), [evidence index](evidence-index.csv), and [workbook instructions](workbook-instructions.md) for traceability, scoring and sources.

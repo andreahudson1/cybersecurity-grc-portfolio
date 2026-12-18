@@ -1,0 +1,9 @@
+Policy ID,Version,Role,Approval / review status,Scenario date,Evidence or limitation
+PHH-AC-001,1.0,CIO,Historical in fictional scenario,2025-11-30,Simulated baseline record; E06 or related source; not actual approval
+PHH-AT-001,1.2,Security Manager,Historical in fictional scenario,2026-01-10,Simulated baseline record; E06 or related source; not actual approval
+PHH-IR-001,1.1,CIO,Historical in fictional scenario,2026-04-15,Simulated baseline record; E06 or related source; not actual approval
+PHH-AU-001,1.0,Security Manager,Historical in fictional scenario,2026-06-30,Simulated baseline record; E06 or related source; not actual approval
+PHH-TP-001,1.0,CIO,Historical in fictional scenario,2026-07-31,Simulated baseline record; E06 or related source; not actual approval
+PHH-AC-001,2.0,Security Manager,Draft prepared,,Synthetic draft; consultation pending
+PHH-AC-001,2.0,Privacy Officer,Pending,,"Review recommended, not yet performed"
+PHH-AC-001,2.0,CIO,Pending,,Approval and effective date not yet established

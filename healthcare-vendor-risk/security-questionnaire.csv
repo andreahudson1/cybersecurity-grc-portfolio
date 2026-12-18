@@ -1,16 +1,21 @@
-vendor_id,question_id,question,expected_answer,vendor_answer,evidence_link,assessor_notes,compliant (Y/N)
-V001,Q01,Do you encrypt data at rest?,Yes,Yes,docs/encryptionspecs.pdf,"AES-256 used for DB; key mgmt via KMS",Y
-V001,Q02,Do you perform annual penetration tests?,Yes,No,,"No pen test reported; uses third-party vuln scans quarterly",N
-V001,Q03,Do you have SOC 2 or equivalent attestation?,Yes,No,,"No attestation; provided security policy docs",N
-V001,Q04,Is MFA required for admin access?,Yes,Yes,docs/mfa-screenshots.pdf,"MFA enforced for admin console",Y
-V001,Q05,Do you run regular vulnerability scans?,Yes,Yes,scans/2026-09-scan.csv,"Quarterly scans; remediation SLAs not documented",Y
-V001,Q06,Do you have an incident response plan?,Yes,Yes,docs/irp.pdf,"IR plan exists; RTOs not explicit",Y
-V002,Q01,Do you encrypt data at rest?,Yes,Yes,docs/enc.pdf,"Only some DBs; backups unclear",N
-V002,Q02,Do you perform annual penetration tests?,Yes,Yes,attestations/pen-test-2025.pdf,"Pen test in 2025; remediation incomplete",Y
-V002,Q03,Do you have SOC 2 or equivalent attestation?,Yes,Yes,attestations/soc2-type2-2024.pdf,"SOC 2 Type II provided",Y
-V003,Q01,Do you encrypt data at rest?,Yes,Yes,docs/enc-tele.pdf,"Encryption with customer-managed keys",Y
-V003,Q02,Do you perform annual penetration tests?,Yes,Yes,attestations/pen-test-2026.pdf,"Pen test with remediation plan",Y
-V003,Q03,Do you have SOC 2 or equivalent attestation?,Yes,No,,"No SOC; HIPAA attestation claimed but not provided",N
-V003,Q04,Is MFA required for admin access?,Yes,Yes,docs/mfa-tele.pdf,"MFA + conditional access",Y
-V003,Q05,Do you run regular vulnerability scans?,Yes,Yes,scans/tele-2026-08.csv,"Monthly scans with prioritized ticketing",Y
-V003,Q06,Do you have an incident response plan?,Yes,Yes,docs/tele-irp.pdf,"IR plan; tested tabletop 2026-04",Y
+Vendor ID,Question ID,Question,Vendor answer (synthetic),Evidence ID,Evidence status,Assessment note,Linked risk ID
+V001,Q01,How are stored PHI and backup copies protected?,AES-256; backup scope unspecified,E001,Partial,Configuration excerpt only; backups/in transit need evidence,R007
+V001,Q02,Has an independent penetration test been performed per proposed assurance policy?,No,E005,Not met,Scanning is not penetration testing,R001
+V001,Q03,SOC 2 Type II or equivalent independent assurance supplied?,No,E005,Not evidenced,Request suitable alternative or escalate,R006
+V001,Q04,MFA enforced for privileged users?,Yes,E002,Partial,Sample config exists; request group coverage and test logs,
+V001,Q05,Regular scans and documented remediation thresholds?,Quarterly; thresholds not supplied,E003,Partial,Require remediation SLA and aging report,R008
+V001,Q06,Incident response and recovery plan tested?,Plan provided; RTO/RPO not supplied,E004,Partial,Recovery objectives and exercise results missing,R002
+V001,Q07,Signed BAA and verified data flows?,Not supplied,E005,Not evidenced,Do not authorize ePHI processing until verified,R009
+V001,Q08,Transmission encryption settings reviewed?,Not supplied,E001,Not evidenced,Request separate TLS configuration,R007
+V002,Q01,Stored PII and backups encrypted?,Some databases; unclear backups,E007,Partial,Self-report only,R003
+V002,Q02,Penetration test and remediation completed?,2025 test reported; remediation incomplete,E007,Not evidenced,Review fresh report and closure evidence,R010
+V002,Q03,Independent control assurance supplied?,2024 SOC 2 reported,E007,Not evidenced,"Request report, scope, period and exceptions",R010
+V002,Q04,Access reviews and termination controls enforced?,Orphaned accounts noted,E007,Partial,Request account inventory and removal evidence,R004
+V003,Q01,Encryption and customer-managed keys?,Yes,E008,Not evidenced,Self-report; request key management and config,
+V003,Q02,Penetration tests with remediation plan?,2026 test reported,E008,Not evidenced,Request report and verify findings closure,
+V003,Q03,Independent assurance report supplied?,No; HIPAA attestation claimed,E008,Not evidenced,Request independent assurance,R011
+V003,Q04,Privileged MFA and location access?,MFA and conditional access reported,E008,Not evidenced,Request enforcement evidence,
+V003,Q05,Regular scans and issue prioritization?,Monthly scans reported,E008,Not evidenced,Request scan evidence,
+V003,Q06,Incident response and tabletop tested?,2026-04 tabletop reported,E008,Not evidenced,Request exercise record,
+V003,Q07,Physical access risks documented and managed?,On-site equipment access needed,E008,Partial,"Verify badges, escort and logs",R005
+V003,Q08,Signed BAA confirmed?,Not supplied,E008,Not evidenced,Verify before full assessment decision,R012

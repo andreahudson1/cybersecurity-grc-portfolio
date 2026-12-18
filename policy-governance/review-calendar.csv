@@ -1,0 +1,11 @@
+Policy ID,Policy name,Owner,Milestone type,Target / baseline due date,Status at snapshot,Notes
+PHH-AC-001,Access control,Security Manager,Baseline review obligation,2026-11-30,Overdue,No new approval inferred
+PHH-AT-001,Security awareness,Training Lead,Baseline review obligation,2027-01-10,Due ≤30d,No new approval inferred
+PHH-IR-001,Incident response,Security Operations Lead,Baseline review obligation,2027-04-15,Current,No new approval inferred
+PHH-AU-001,Logging and monitoring,Security Operations Lead,Baseline review obligation,2027-06-30,Current,No new approval inferred
+PHH-TP-001,Third-party access,Vendor Risk Lead,Baseline review obligation,2027-07-31,Current,No new approval inferred
+PHH-AC-001,Access control,GRC,Draft stakeholder consultation,2026-12-23,Planned,"Privacy, HR, Security and data-owner feedback"
+PHH-AC-001,Access control,CIO,Proposed executive decision,2027-01-08,Planned,Pending signed approval; date is a target
+PHH-AC-001,Access control,Security Manager,Proposed rollout readiness review,2027-01-15,Planned,Effective date TBD
+PHH-AC-001,Access control,GRC / Training,Training preparation deadline,2027-01-22,Planned,Training not assigned; due date for prep only
+PHH-AC-001,Access control,Security Manager,Verification of selected remediation,2027-02-12,Planned,Require dated evidence and follow-up
