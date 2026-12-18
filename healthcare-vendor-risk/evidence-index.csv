@@ -1,0 +1,9 @@
+Evidence ID,Vendor ID,Artifact,Evidence date,Path,Scope,Limitation
+E001,V001,Encryption configuration excerpt,2026-09-15,evidence/encryption-configuration.md,Data-at-rest and backup settings,At-rest encryption shown; backup protection not demonstrated.
+E002,V001,MFA configuration excerpt,2026-09-15,evidence/mfa-configuration.md,Admin console policy,Sample config indicates administrative MFA; no independent test logs.
+E003,V001,Vulnerability scan excerpt,2026-09-30,evidence/vulnerability-scan.md,Quarterly scan sample,Scan exists; remediation SLA and complete scan population not verified.
+E004,V001,Incident response plan excerpt,2026-09-15,evidence/incident-response-plan.md,Incident contacts and procedure,Recovery objectives and tabletop records missing.
+E005,V001,Vendor assurance response,2026-10-12,evidence/assurance-response.md,"Test, assurance and BAA responses","No penetration test, assurance report, or signed BAA supplied in scenario."
+E006,V001,Draft exception request,2026-10-12,evidence/draft-exception-request.md,Approval and conditions,Unapproved draft; does not authorize live processing.
+E007,V002,Preliminary questionnaire notes,2026-10-12,evidence/medsupply-screen.md,Vendor-reported controls,Self-report only; no source evidence attached.
+E008,V003,Preliminary questionnaire notes,2026-10-12,evidence/telehealth-screen.md,Vendor-reported controls,Self-report only; no source evidence attached.

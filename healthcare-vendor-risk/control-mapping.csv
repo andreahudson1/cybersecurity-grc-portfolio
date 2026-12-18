@@ -1,11 +1,21 @@
-vendor_id,control_id,control_description,required_by_framework,vendor_control_status,notes,gap
-V001,NIST-PR.DS-1,Protect data at rest,NIST CSF,Implemented,"AES-256, KMS in use",No
-V001,HIPAA-164.312(a)(2)(iii),Encryption and decryption,HIPAA,Implemented,"Encryption in transit & rest",No
-V001,NIST-IR-1,Incident response plan,NIST SP 800-53,Partially Implemented,"Plan exists; RTOs unclear",Yes
-V001,NIST-RA-5,Vulnerability scanning,NIST CSF,Implemented,"Quarterly scans",No
-V001,NIST-CA-2,Pen test attestation,NIST SP 800-53,Not Implemented,"No pentest; only scanning",Yes
-V002,NIST-PR.AC-1,Access management,NIST CSF,Partially Implemented,"Role-based access; some orphaned accounts",Yes
-V002,HIPAA-164.308(a)(1),Security management process,HIPAA,Implemented,"Risk assessment 2024",No
-V003,NIST-PR.DS-2,Key management,NIST CSF,Implemented,"Customer-managed keys",No
-V003,HIPAA-164.308(a)(6),Incident response,HIPAA,Implemented,"Tabletop tested 2026-04",No
-V003,NIST-CA-2,Pen test attestation,NIST SP 800-53,Implemented,"Pentest 2026 with remediation plan",No
+Vendor ID,Control ID,Framework,Version,Control topic,Evidence ID,Status,Assessment note,Risk ID
+V001,PR.DS-01,NIST CSF,2.0,Data at rest protection,E001,Partial,"Primary DB shown, backup scope unverified",R007
+V001,164.312(a)(2)(iv),HIPAA,45 CFR,Encryption/decryption (addressable),E001,Partial,Evaluate safeguards via risk analysis,R007
+V001,PR.DS-02,NIST CSF,2.0,Data in transit protection,E001,Not evidenced,TLS evidence missing,R007
+V001,164.312(e)(2)(ii),HIPAA,45 CFR,Transmission encryption (addressable),E001,Not evidenced,Request TLS settings,R007
+V001,IR-8,NIST SP 800-53,Rev. 5,Incident response plan,E004,Partial,Test evidence absent,R002
+V001,CP-2,NIST SP 800-53,Rev. 5,Contingency plan and objectives,E004,Partial,RTO/RPO missing,R002
+V001,RA-5,NIST SP 800-53,Rev. 5,Vulnerability monitoring/scanning,E003,Partial,Scan population and SLA unverified,R008
+V001,CA-8,NIST SP 800-53,Rev. 5,Penetration testing,E005,Not met,Assurance required by modeled policy,R001
+V001,GV.SC-07,NIST CSF,2.0,Supplier risk monitoring,E005,Not evidenced,Independent assurance absent,R006
+V001,164.308(b),HIPAA,45 CFR,Business associate arrangements,E005,Not evidenced,Signed BAA not supplied,R009
+V001,IA-2,NIST SP 800-53,Rev. 5,Identification and authentication,E002,Partial,Admin MFA configuration; verify operating scope,
+V002,PR.DS-01,NIST CSF,2.0,Data at rest protection,E007,Partial,Some data encrypted; backups unclear,R003
+V002,PR.AA-05,NIST CSF,2.0,Permissions and entitlement reviews,E007,Partial,Orphaned accounts,R004
+V002,CA-8,NIST SP 800-53,Rev. 5,Penetration testing,E007,Not evidenced,Self-reported 2025 test; no current evidence,R010
+V003,PR.DS-01,NIST CSF,2.0,Data at rest protection,E008,Not evidenced,Customer-managed keys reported only,
+V003,164.308(a)(6),HIPAA,45 CFR,Security incident procedures,E008,Not evidenced,Tabletop reported; no artifact,
+V003,CA-8,NIST SP 800-53,Rev. 5,Penetration testing,E008,Not evidenced,Report not supplied,
+V003,PR.AA-06,NIST CSF,2.0,Physical access management,E008,Partial,On-site access needed; controls not evidenced,R005
+V003,GV.SC-07,NIST CSF,2.0,Supplier risk monitoring,E008,Not evidenced,Independent assurance absent,R011
+V003,164.308(b),HIPAA,45 CFR,Business associate arrangements,E008,Not evidenced,Signed BAA not supplied,R012
